@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AgriGuard AI",
+  "description": "An advanced crop disease identification tool using Gemini AI to provide diagnosis and solutions in multiple languages for farmers worldwide.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
